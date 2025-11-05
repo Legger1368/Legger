@@ -1,0 +1,17 @@
+.favorite-empty {
+  text-align: center;
+  margin-top: 4rem;
+  padding: 2rem;
+  color: #333;
+}
+
+.favorite-empty h3 {
+  font-size: 1.8rem;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.favorite-empty p {
+  font-size: 1rem;
+  color: #555;
+}
